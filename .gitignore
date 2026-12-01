@@ -1,0 +1,8 @@
+# Generated and local files
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
